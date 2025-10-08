@@ -1,0 +1,61 @@
+
+body{
+    background-color:rgba(225, 225, 216, 0.47);
+    margin: 90px  49px;
+    padding: 4px 1pc ;
+}
+.max{
+    display:flex ; 
+    padding: 1em 10em;
+     margin: 2em 0em;
+     gap: ;
+     
+     
+}
+
+.letter{
+    color: pink;
+    padding-bottom: 0.6pc;
+    font-size: 16px;
+    
+}
+.class{
+    padding-top: 2.8pc;
+    padding: 1;
+    font-weight: bold ;
+    font-size: 3pc;
+
+}
+
+#max{
+    padding: 2pc 6pc ;
+     margin: ; 
+     background-color: white;
+     align-items: 
+}
+
+.jay{
+    letter-spacing: 3px;
+     padding: 2px 0px;
+    margin: 20px 20px;
+}
+
+.arrow-icon{
+    margin-left: -5em;
+     background-color: pink;
+     border-radius: 2pc;
+     padding: 13px 23px;
+     color: white;
+     border-color: pink;
+     cursor: pointer;
+}
+
+.place{
+    padding: 13px 4pc;
+    margin-top: 39px ;
+    border-radius: 20pc;
+     border-color: pink;
+     box-decoration-break: none;
+
+}
+
